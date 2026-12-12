@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VIDEO AI — OAuth Redirect</title>
+  <style>
+    body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center; font-family:-apple-system,BlinkMacSystemFont,sans-serif; background:#F2F2F7; color:#1C1C1E; }
+    .box { background:#fff; border-radius:24px; padding:28px 24px; max-width:360px; text-align:center; box-shadow:0 8px 28px rgba(0,0,0,.06); }
+    p { font-size:13px; color:#636366; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h3>Returning to VIDEO AI…</h3>
+    <p>Completing authorization on your private Tailscale device.</p>
+  </div>
+  <script>
+    (function () {
+      var qs = window.location.search || "";
+      window.location.replace("https://star.tail6db03c.ts.net/api/oauth/tiktok/callback" + qs);
+    })();
+  </script>
+</body>
+</html>
